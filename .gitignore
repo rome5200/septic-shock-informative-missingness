@@ -1,0 +1,27 @@
+# MIMIC-IV data and everything derived from it must never be committed (PhysioNet DUA)
+01_data/
+03_result/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pt
+*.pth
+*.h5
+*.json
+*.log
+*.png
+*.pdf
+*.xlsx
+*.pptx
+*.ipynb
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
